@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1785158327 source:c:\users\mohamed diop\desktop\programmation_c\exemple2\driver_capteur\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+
